@@ -10,7 +10,7 @@ public class MainWindow extends JFrame {
     
 
     public MainWindow() {
-        setTitle("Notification Viewer");
+        setTitle("Notification Viewer App");
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 
         mainPanel = new JPanel();

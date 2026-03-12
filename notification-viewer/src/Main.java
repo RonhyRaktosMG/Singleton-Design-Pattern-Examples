@@ -11,7 +11,7 @@ public class Main {
 
 
         javax.swing.SwingUtilities.invokeLater(() -> {
-            MainWindow mainWindow = new MainWindow();
+            new MainWindow();
         });
     }
 }

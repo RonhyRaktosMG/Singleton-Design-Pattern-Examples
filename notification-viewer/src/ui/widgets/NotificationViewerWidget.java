@@ -15,7 +15,7 @@ public class NotificationViewerWidget extends JPanel {
         notificationArea.setEditable(false);
         add(new JScrollPane(notificationArea), BorderLayout.CENTER);
 
-        setPreferredSize(new Dimension(200, 300));
+        setPreferredSize(new Dimension(200, 32000));
 
         // Load existing notifications
         loadNotifications();
